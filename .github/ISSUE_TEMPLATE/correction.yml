@@ -1,0 +1,31 @@
+name: 勘误与补充 / Correction
+description: 指出事实、年代、作者、来源、译名或图片标注错误 / Report factual, date, attribution, source or translation errors
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 页面 URL / Page URL
+      placeholder: https://chenhua.net/...
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前写法 / What the page says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 建议更正 / Suggested correction
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据 / Sources
+      description: 请给出馆藏页、出版物、DOI、档案或其他可核查来源链接。
+    validations:
+      required: false

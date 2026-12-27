@@ -1,0 +1,30 @@
+name: 反馈与建议 / Feedback
+description: 页面问题、内容建议、使用体验或功能反馈 / Page issues, content suggestions, UX or feature feedback
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量写明页面 URL 与具体位置；不要在公开 Issue 中上传身份证件、住址或其他敏感个人信息。
+  - type: input
+    id: page
+    attributes:
+      label: 相关页面 URL / Page URL
+      placeholder: https://chenhua.net/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 反馈内容 / What happened or what to improve
+      description: 请说明看到了什么、期望是什么；如有截图可粘贴公开图片链接。
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息 / Additional context
+      description: 浏览器、设备、语言版本（中文 / English）或其他上下文。
+    validations:
+      required: false

@@ -2,6 +2,15 @@
 
 尘画（chenhua.net）AI 图像内容仓。记录 AI 生成图像、配方、系列、故事、模型比较与方法，供 `ai.chenhua.net`（指南）与 `aiera.chenhua.net`（记录站）构建使用。
 
+## 反馈与勘误
+
+全站（`chenhua.net` 及 10 个分站）的反馈、勘误、版权更正与下架请求统一提交到本仓库的 Issue：
+
+- 反馈入口：https://github.com/chenhuart/ai-image-generation-guide/issues/new/choose
+- Issue 列表：https://github.com/chenhuart/ai-image-generation-guide/issues/
+- 标题前缀：`[Feedback]` 页面/内容建议，`[Correction]` 事实与来源勘误，`[Takedown]` 版权与署名更正。
+- 请不要在公开 Issue 中上传身份证件、签名、住址或其他敏感材料；说明相关页面 URL、作品位置与可核查依据即可。
+
 ## 职责
 
 - `images/<series>/<id>.md`：AI 图像记录，唯一事实源；权威展示页在 `aiera.chenhua.net/image/<id>.html`。
