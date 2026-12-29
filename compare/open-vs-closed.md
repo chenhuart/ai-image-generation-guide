@@ -9,7 +9,8 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/compare-open-vs-closed.jpg
-image_alt_zh: 'File:Open-Source-Tangram-Analogy-Transparency.png'
+image_alt_zh: '开源拼图类比示意图：多块透明拼板组合成整体（Japolinario，CC BY 4.0）'
+image_alt_en: 'Open-source tangram analogy: transparent tiles assembled into a whole (Japolinario, CC BY 4.0)'
 image_credit_zh: 'Japolinario · CC BY 4.0'
 image_source: 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Open-Source-Tangram-Analogy-Transparency.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original'
 commercial_ok: true

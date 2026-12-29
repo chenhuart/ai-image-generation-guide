@@ -9,7 +9,8 @@ date: '2026-12-14'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/compare-workflow-efficiency.jpg
-image_alt_zh: 'File:Efficiency diagram by Zureks.svg'
+image_alt_zh: '工作流效率示意图：串联步骤与并行分支的耗时对比（Zureks，公有领域）'
+image_alt_en: 'Workflow efficiency diagram comparing serial steps and parallel branches (Zureks, public domain)'
 image_credit_zh: 'Zureks · Public domain'
 image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Efficiency_diagram_by_Zureks.svg/1280px-Efficiency_diagram_by_Zureks.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 commercial_ok: true

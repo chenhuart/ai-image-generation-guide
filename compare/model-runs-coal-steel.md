@@ -11,9 +11,11 @@ created: '2026-12-02'
 license: CC BY 4.0
 license_url: "https://creativecommons.org/licenses/by/4.0/"
 image: /assets/img/compare-model-runs-coal-steel.jpg
-image_alt_zh: 'File:Sole of foot of an infant held between the middle finge'
-image_credit_zh: 'Basile Morin · CC BY-SA 4.0'
-image_source: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sole_of_foot_of_an_infant_held_between_the_middle_finger_and_the_ring_finger_of_an_adult_hand_for_size_comparison.jpg/1280px-Sole_of_foot_of_an_infant_held_between_the_middle_finger_and_the_ring_finger_of_an_adult_hand_for_size_comparison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+image_alt_zh: '4.5 模型运行的煤与钢静物：煤块偏左，拉丝钢板占据大面积，冷侧光对比强烈'
+image_alt_en: 'Coal and steel still life from the 4.5 run: coal left of centre, brushed steel plate filling the field, hard cold side light'
+image_credit_zh: '尘画 AI 生成图（4.5 运行）· CC BY 4.0'
+image_credit_en: 'Frame & Grain AI-generated image (4.5 run) · CC BY 4.0'
+image_source: 'https://ai.chenhua.net/legal/copyright/'
 commercial_ok: true
 ---
 
